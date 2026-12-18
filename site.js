@@ -12,8 +12,8 @@ window.SITE = {
   openToWork: true,    // shows the "Open to new opportunities" badge
 
   // Contact — fill in only what you want public
-  email: "",           // e.g. "you@example.com"
-  github: "",          // full URL
-  linkedin: "",        // full URL
+  email: "aneeq178@gmail.com",
+  github: "https://github.com/aneeq178",
+  linkedin: "https://www.linkedin.com/in/aneeq-ahmed-93b4621a7",
   resume: ""           // e.g. "Aneeq-Ahmed-CV.pdf" (put the file in this folder)
 };
