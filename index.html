@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aneeq Ahmed | Full Stack Engineer</title>
+  <meta name="description" content="Aneeq Ahmed is a Full Stack Engineer building AI-powered products for web, desktop and mobile." />
+  <script>try{const t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%236d5dfc'/><stop offset='1' stop-color='%2322d3ee'/></linearGradient></defs><rect width='64' height='64' rx='32' fill='url(%23g)'/><text x='50%' y='54%' font-family='Arial' font-weight='700' font-size='24' text-anchor='middle' dominant-baseline='middle' fill='white'>AA</text></svg>" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Aneeq Ahmed, back to top"><span class="avatar" data-initials>AA</span><span data-name>Aneeq Ahmed</span></a>
+      <nav class="nav" id="nav">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#bella">Featured</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" aria-label="Toggle theme">
+          <svg class="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menu-btn" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav">
+          <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero container">
+      <div class="hero-copy">
+        <span class="status" id="status"><i></i>Open to new opportunities</span>
+        <h1 data-name>Aneeq Ahmed</h1>
+        <p class="hero-tag">Full Stack Engineer building <em class="serif">AI-powered</em> products for web, desktop and mobile.</p>
+        <p class="hero-text">I build AI agents for chat, voice and the web on the OpenAI and Gemini APIs, real-time backends on MQTT and Redis, and Flutter and Electron apps at QLU.ai. Featured here: <a href="#bella">Bella</a>, an AI meeting assistant, and <a href="#rayyan">Rayyan</a>, an autonomous web research agent.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#bella">See Bella <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="#projects">All projects</a>
+        </div>
+        <div class="socials" id="hero-socials"></div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="portrait" id="portrait">
+          <div class="portrait-fallback"><span data-initials>AA</span></div>
+        </div>
+        <div class="chip chip-top"><span class="chip-ico">✦</span><div><b>Building AI agents</b><small>Full Stack Engineer @ QLU.ai</small></div></div>
+        <div class="chip chip-bottom"><span class="chip-ico">◆</span><div><b>3+ years shipping</b><small>web · desktop · mobile</small></div></div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+    <!-- ABOUT -->
+    <section id="about" class="section container">
+      <p class="eyebrow">About</p>
+      <h2>An engineer who connects <em class="serif">AI</em> to real products.</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I'm a <strong>Full Stack Engineer</strong> in Islamabad, Pakistan, with 3+ years building and debugging production web, desktop and mobile applications. I like planning a feature properly, from the service architecture, data flows and ERDs down to the API and the screen.</p>
+          <p>At <strong>QLU.ai</strong> I build AI agents for chat, voice and web applications, AI meeting workflows for transcription, notes and summaries, and AI-powered recruitment workflows for a leading executive search firm. I also built a real-time chat backend on MQTT and Redis, and worked on <strong>QLU World</strong> and <strong>QLU Social</strong>. I started in Flutter and still ship mobile apps alongside the AI work.</p>
+        </div>
+        <div class="stats">
+          <div class="stat"><b><span data-count="3">0</span><i>+</i></b><span>Years of experience</span></div>
+          <div class="stat"><b><span data-count="3">0</span></b><span>Companies</span></div>
+          <div class="stat"><b><span data-count="3">0</span></b><span>Platforms: web, desktop, mobile</span></div>
+          <div class="stat"><b><span data-count="2">0</span></b><span>AI platforms: OpenAI, Gemini</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section container">
+      <p class="eyebrow">Experience</p>
+      <h2>Where I've <em class="serif">worked.</em></h2>
+      <div class="xp-list">
+        <article class="xp">
+          <p class="xp-date">Jun 2024 — Present</p>
+          <div class="xp-body">
+            <div class="xp-head"><span class="logo">QL</span><div><h3>Full Stack Engineer</h3><p><strong>QLU.ai</strong> · Islamabad, Pakistan</p></div></div>
+            <ul>
+              <li>Built <strong>AI agents</strong> for chat, voice and web applications using the OpenAI and Gemini APIs, and AI meeting workflows for transcription, notes, summaries and action items</li>
+              <li>Developed AI-powered recruitment workflows for a leading executive search firm, and integrated candidate-management workflows with <strong>Ezekia CRM</strong></li>
+              <li>Designed and implemented a <strong>real-time chat backend</strong> for a social application using MQTT messaging, Redis, event-driven services, and cron jobs and timers for scheduled messages</li>
+              <li>Worked on <strong>QLU World</strong> desktop (Electron, React), QLU World mobile (Flutter) and <strong>QLU Social</strong> (Flutter)</li>
+              <li>Planned service architecture, algorithms and data flows; created ERDs and software design diagrams, tested implementations, and used a branch-based Git workflow through merges</li>
+              <li>Developed REST APIs with Node.js, Express.js, PostgreSQL and Firebase; managed Google Cloud deployments, Docker, CI/CD pipelines and application and resource monitoring</li>
+            </ul>
+          </div>
+        </article>
+        <article class="xp">
+          <p class="xp-date">Sep 2023 — May 2024</p>
+          <div class="xp-body">
+            <div class="xp-head"><span class="logo">OD</span><div><h3>Software Developer (Part-Time)</h3><p><strong>Onez Dev Solutions</strong> · Karachi, Pakistan</p></div></div>
+            <ul>
+              <li>Developed <strong>Flutter</strong> features for food-delivery and ride-sharing applications</li>
+              <li>Integrated Google Maps, payment gateways and third-party APIs</li>
+              <li>Debugged and improved production features</li>
+            </ul>
+          </div>
+        </article>
+        <article class="xp">
+          <p class="xp-date">Jan 2023 — May 2024</p>
+          <div class="xp-body">
+            <div class="xp-head"><span class="logo">LV</span><div><h3>Junior Developer, previously Flutter Intern</h3><p><strong>Logic Valley</strong> · Islamabad, Pakistan</p></div></div>
+            <ul>
+              <li>Progressed from Flutter Intern to Junior Developer within six months (Jul 2023)</li>
+              <li>Independently delivered application modules and responsive UI components</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS (rendered from projects.js) -->
+    <div id="featured"></div>
+
+    <!-- SELECTED WORK -->
+    <section id="projects" class="section container">
+      <p class="eyebrow">Selected work</p>
+      <h2>More products I've <em class="serif">worked on.</em></h2>
+      <p class="section-sub">AI chatbots and agents, real-time backends, and mobile and desktop apps, including Flutter apps live on both app stores.</p>
+      <div class="work-grid" id="work-grid"></div>
+    </section>
+
+    <!-- STACK -->
+    <section id="skills" class="section container">
+      <p class="eyebrow">Stack</p>
+      <h2>Tools I <em class="serif">reach for.</em></h2>
+      <div class="stack-grid" id="stack-grid"></div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section container">
+      <p class="eyebrow">Education</p>
+      <h2>Where I <em class="serif">studied.</em></h2>
+      <article class="edu-card">
+        <span class="edu-tag">Air University · 2024</span>
+        <h3>BS Computer Science</h3>
+        <p class="muted">Air University, Islamabad</p>
+        <p><strong>Final year project:</strong> a contractor marketplace app connecting construction contractors with businesses and individual customers.</p>
+      </article>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container contact">
+      <p class="eyebrow center">Contact</p>
+      <h2>Let's build <em class="serif">something</em> together.</h2>
+      <p class="section-sub center">I'm open to new opportunities. If you have a role or a product that needs AI agents, real-time systems or a cross-platform app, I'd like to hear about it.</p>
+      <div class="contact-cta" id="contact-cta"></div>
+      <div class="contact-links" id="contact-links"></div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <span>© <span id="year"></span> <span data-name>Aneeq Ahmed</span></span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lb-btn lb-close" aria-label="Close">×</button>
+    <button class="lb-btn lb-prev" aria-label="Previous image">‹</button>
+    <img alt="" />
+    <button class="lb-btn lb-next" aria-label="Next image">›</button>
+    <p class="lb-cap"></p>
+  </div>
+
+  <script src="site.js"></script>
+  <script src="projects.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
