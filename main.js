@@ -17,7 +17,7 @@
   document.querySelectorAll("[data-name]").forEach(e => S.name && (e.textContent = S.name));
   document.querySelectorAll("[data-initials]").forEach(e => S.initials && (e.textContent = S.initials));
   if (S.openToWork === false) $("#status").remove();
-  if (S.photo) $("#portrait").innerHTML = `<img src="${esc(S.photo)}" alt="${esc(S.name)}" />`;
+  if (S.photo) $("#portrait").classList.add("has-photo"), $("#portrait").innerHTML = `<img src="${esc(S.photo)}" alt="${esc(S.name)}" />`;
 
   const socials = [
     S.github && { href: S.github, label: "GitHub", icon: "github" },

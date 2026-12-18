@@ -8,7 +8,7 @@ window.SITE = {
   role: "Full Stack Engineer",
   company: "QLU.ai",
   location: "Islamabad, Pakistan",
-  photo: "images/profile.png", // e.g. "images/profile.jpg" — leave "" to show the initials card
+  photo: "images/profile.jpg", // e.g. "images/profile.jpg" — leave "" to show the initials card
   openToWork: true,    // shows the "Open to new opportunities" badge
 
   // Contact — fill in only what you want public
